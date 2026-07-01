@@ -1,5 +1,4 @@
 package test_task;
-
 import java.util.*;
 
 public class Effectivity{

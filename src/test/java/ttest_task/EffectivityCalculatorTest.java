@@ -9,7 +9,6 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.*;
 
 class EffectivityCalculatorTest {
-
     @Test
     void EffectivityCalculator() {
         Effectivity e = new Effectivity("1-5", "MC-21");

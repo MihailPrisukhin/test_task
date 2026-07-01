@@ -5,7 +5,6 @@ import test_task.Effectivity;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-
 class EffectivityTest {
 
     @Test
